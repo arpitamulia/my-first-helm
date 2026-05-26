@@ -1,0 +1,12 @@
+namespace: my-helm-dev
+deployment:
+  name: globe
+  replicas: 2
+
+services:
+  name: globe-service
+
+image:
+  repository: adamtravis/rollouts
+  tag: green
+  pullPolicy: IfNotPresent

@@ -1,0 +1,11 @@
+deployment:
+  name: globe
+  replicas: 4
+
+services:
+  name: globe-service
+
+image:
+  repository: adamtravis/rollouts
+  tag: Green
+  pullPolicy: IfNotPresent
